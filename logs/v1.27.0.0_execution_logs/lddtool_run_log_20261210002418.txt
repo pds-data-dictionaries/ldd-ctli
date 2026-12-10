@@ -1,9 +1,9 @@
 
 >>  INFO LDDTOOL Version: 16.3.2
->>  INFO IM Version Id: 1.26.0.0
+>>  INFO IM Version Id: 1.27.0.0
 >>  INFO IM Namespace Id: pds
 >>  INFO IM Label Version Id: 1.0
->>  INFO Date: Thu Dec 10 00:20:33 UTC 2026
+>>  INFO Date: Thu Dec 10 00:24:19 UTC 2026
 >>  INFO PARENT_DIR: /tmp/lddtool-16.3.2/Data/
 
 >>> INFO Init:  - Config.Properties Namespace Id Found:ctli
@@ -28,19 +28,18 @@
 
 Input:
 
-     - IM Version: 1Q00
+     - IM Version: 1R00
      - PDS4 Flag: true
      - LDD Flag: true
-     - IM Version: true
      - Export JSON Flag: true
 
      - Ingest LDD(s): /home/runner/work/ldd-ctli/ldd-ctli/src/PDS4_CTLI_IngestLDD.xml
 
 Output:
 
-     - ./PDS4_CTLI_1Q00_3000.xsd
-     - ./PDS4_CTLI_1Q00_3000.sch
-     - ./PDS4_CTLI_1Q00_3000.xml
-     - ./export/PDS4_PDS_1Q00.JSON
+     - ./PDS4_CTLI_1R00_3000.xsd
+     - ./PDS4_CTLI_1R00_3000.sch
+     - ./PDS4_CTLI_1R00_3000.xml
+     - ./export/PDS4_PDS_1R00.JSON
 
 >>  INFO Exit(0)
