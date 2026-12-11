@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-  <!-- PDS4 Schematron for Name Space Id:ctli  Version:2.6.0.0 - Mon Nov 16 21:16:33 UTC 2026 -->
-  <!-- Generated from the PDS4 Information Model Version 1.26.0.0 - System Build 16.1	 -->
+  <!-- PDS4 Schematron for Name Space Id:ctli  Version:3.0.0.0 - Thu Dec 10 00:24:19 UTC 2026 -->
+  <!-- Generated from the PDS4 Information Model Version 1.27.0.0 - System Build 18.0	 -->
   <!-- *** This PDS4 schematron file is an operational deliverable. *** -->
 <sch:schema xmlns:sch="http://purl.oclc.org/dsdl/schematron" queryBinding="xslt2">
 
@@ -8,7 +8,7 @@
 
   <sch:ns uri="http://www.w3.org/2001/XMLSchema-instance" prefix="xsi"/>
   <sch:ns uri="http://pds.nasa.gov/pds4/pds/v1" prefix="pds"/>
-  <sch:ns uri="http://pds.nasa.gov/pds4/ctli/v2" prefix="ctli"/>
+  <sch:ns uri="http://pds.nasa.gov/pds4/ctli/v3" prefix="ctli"/>
 
 		   <!-- ================================================ -->
 		   <!-- NOTE:  There are two types of schematron rules.  -->
@@ -27,7 +27,7 @@
   </sch:pattern>
   <sch:pattern>
     <sch:rule context="ctli:Type_List_Set">
-      <sch:assert test="false()">
+      <sch:assert test="false()" role="warning">
         <title>ctli:Type_List_Set/Rule</title>
         ctli:Type_List_Set is deprecated and should not be used.</sch:assert>
     </sch:rule>
